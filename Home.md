@@ -1,3 +1,7 @@
 Welcome to the vscode-dbg-ext-o3de-lua wiki!
 
-More info coming soon!
+For end user documentation on advanced settings for this extension:
+
+
+For developers, curious how this extension works:
+
