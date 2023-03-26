@@ -10,7 +10,7 @@ This button, by default, opens the Lua file with LuaIDE.exe, which is the defaul
   
 You can customize what debugger to use when clicking this very same button(![image](https://user-images.githubusercontent.com/55470327/227792302-f0253c3b-e969-42a6-9ff0-e476c31b31a3.png)) by specifying a URI in the registry key: `O3DE/Lua/Debugger/Uri`.  
 This means that as long as your custom Lua debugger is setup in your computer to wake up when the OS opens said URI then you'll be able to bypass LuaIDE.exe. In particular the URI for this VSCode debugger extension is: `vscode://lumbermixalot.o3de-lua-debug/debug?`.  
-For a complete example, this how I customized my <GAME>/Registry/<game>.setreg:  
+For a complete example, this how I customized my \<GAME\>/Registry/\<game\>.setreg:  
 ```json
 {
     "O3DE": {
