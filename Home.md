@@ -28,9 +28,9 @@ For a complete example, this how I customized my \<GAME\>/Registry/\<game\>.setr
 Thanks to this one-time configuration on my game project, I don't need any other particular setting to use this Lua debugger extension.  
 This registry key is optional to configure, and if you don't desire to do so, then continue reading...
 
-For end user documentation on advanced settings for this extension:  
+* For end user documentation on advanced settings for this extension:  
 [[Advanced Settings For This Extension|Advanced-Settings-For-This-Extension]]
 
-For developers, curious how this extension works:  
+* For developers, curious how this extension works:  
 [[Developer's Guide|Developer's-Guide]]
 
